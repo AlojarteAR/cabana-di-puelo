@@ -5,21 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cabaña Di Puelo | Lago Puelo</title>
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#f4f1ea;color:#2b2b2b;text-align:center}
+body{font-family:Arial,sans-serif;margin:0;background:#faf6ef;color:#333;text-align:center}
 header{padding:20px 15px 5px}
 .logo{width:150px;border-radius:50%}
-h1{margin:10px 0 5px;color:#2e5e3f}
+h1{margin:10px 0 5px;color:#1f4d3a}
+h2{color:#1f4d3a}
 .frase{font-size:17px;margin:0 15px 15px}
-.boton{display:block;max-width:340px;margin:10px auto;padding:14px;border-radius:30px;background:#2e5e3f;color:#fff;text-decoration:none;font-weight:bold;font-size:16px}
-.whatsapp{background:#25d366}
-.resena{background:#f9ab00;color:#000}
-.slider{display:flex;overflow-x:auto;gap:10px;padding:15px;scroll-snap-type:x mandatory}
-.slider img{width:85%;max-width:420px;border-radius:15px;scroll-snap-align:center}
+.principal{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;align-items:center;max-width:950px;margin:10px auto;padding:15px;text-align:left}
+.cuadro{position:relative;width:100%;max-width:520px}
+.cuadro img{width:100%;height:360px;object-fit:cover;border-radius:18px;display:none}
+.cuadro img.activa{display:block}
+.flecha{position:absolute;top:50%;transform:translateY(-50%);background:rgba(31,77,58,.85);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:20px;cursor:pointer}
+.izq{left:10px}
+.der{right:10px}
+.descripcion{flex:1;min-width:260px;background:#fff;border-radius:18px;padding:22px;box-shadow:0 2px 8px rgba(0,0,0,.08);font-size:17px;line-height:1.6}
+.descripcion h2{margin-top:0}
+.boton{display:block;max-width:340px;margin:12px auto;padding:14px;border-radius:30px;background:#1f4d3a;color:#fff;text-decoration:none;font-weight:bold;font-size:16px;text-align:center}
+.whatsapp{background:#25d366;color:#06351c}
+.botones-chicos{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:560px;margin:15px auto;padding:0 12px}
+.botones-chicos a{flex:1 1 30%;background:#1f4d3a;color:#fff;text-decoration:none;font-weight:bold;font-size:14px;padding:10px 6px;border-radius:22px}
 section{padding:15px}
-.tarjeta{background:#fff;border-radius:15px;padding:15px;margin:15px auto;max-width:420px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.tarjeta{background:#fff;border-radius:15px;padding:15px;margin:15px auto;max-width:420px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .tarjeta img{width:100%;border-radius:12px}
 ul{list-style:none;padding:0;font-size:17px;line-height:1.9}
-footer{padding:20px;font-size:14px}
+footer{padding:20px;font-size:14px;color:#666}
 </style>
 </head>
 <body>
@@ -28,14 +37,11 @@ footer{padding:20px;font-size:14px}
 <img class="logo" src="logo.png" alt="Logo Cabaña Di Puelo">
 <h1>Bienvenidos a Cabaña Di Puelo</h1>
 <p class="frase">Cabaña para 4 personas, al pie del Cerro Currumahuida en plena Patagonia</p>
-<a class="boton whatsapp" href="https://wa.link/ny9nx4">💬 Consultar por WhatsApp</a>
-<a class="boton" href="https://www.instagram.com/cabanadipuelo/">📷 Instagram</a>
-<a class="boton" href="https://www.booking.com/hotel/ar/cabana-di-puelo.es.html">🏠 Reservar en Booking</a>
-<a class="boton" href="https://share.google/JYMd2olHOA7X7phgZ">📍 Cómo llegar</a>
 </header>
 
-<div class="slider">
-<img src="portada.jpeg" alt="Cabaña Di Puelo">
+<div class="principal">
+<div class="cuadro">
+<img class="activa" src="portada.jpeg" alt="Cabaña Di Puelo">
 <img src="habitacionmatrimonial.jpeg" alt="Habitación matrimonial">
 <img src="habitacionindividual.jpeg" alt="Habitación individual">
 <img src="livingcocina.jpeg" alt="Living cocina">
@@ -43,9 +49,25 @@ footer{padding:20px;font-size:14px}
 <img src="parilla2.jpeg" alt="Parrilla">
 <img src="parilla1.jpeg" alt="Parrilla">
 <img src="bano.jpeg" alt="Baño">
+<button class="flecha izq" onclick="mover(-1)">&#10094;</button>
+<button class="flecha der" onclick="mover(1)">&#10095;</button>
 </div>
 
-<a class="boton whatsapp" href="https://wa.link/ny9nx4">💬 Consultar disponibilidad</a>
+<div class="descripcion">
+<h2>Cabaña Di Puelo</h2>
+<p>Cabaña Di Puelo, en Lago Puelo, Chubut. Un lugar tranquilo entre montañas y lago, ideal para descansar en familia o en pareja.</p>
+<p>Capacidad para 4 personas, al pie del Cerro Currumahuida, en plena Patagonia.</p>
+<a class="boton whatsapp" href="https://wa.link/ny9nx4">💬 Consultar por WhatsApp</a>
+</div>
+</div>
+
+<div class="botones-chicos">
+<a href="https://www.instagram.com/cabanadipuelo/">📷 Instagram</a>
+<a href="#">👍 Facebook</a>
+<a href="https://www.booking.com/hotel/ar/cabana-di-puelo.es.html">🏠 Booking</a>
+<a href="#">🏡 Airbnb</a>
+<a href="https://share.google/JYMd2olHOA7X7phgZ">📍 Cómo llegar</a>
+</div>
 
 <section>
 <h2>La cabaña</h2>
@@ -116,10 +138,22 @@ footer{padding:20px;font-size:14px}
 </section>
 
 <a class="boton" href="reglamento.pdf">📋 Reglamento de la cabaña</a>
-<a class="boton resena" href="https://g.page/r/CZjzp3fYiK-nEBM/review">⭐ Dejanos tu reseña en Google</a>
+<a class="boton" href="https://g.page/r/CZjzp3fYiK-nEBM/review">⭐ Dejanos tu reseña en Google</a>
 <a class="boton whatsapp" href="https://wa.link/ny9nx4">💬 Escribinos por WhatsApp</a>
 
 <footer>Cabaña Di Puelo, Lago Puelo, Chubut, Patagonia Argentina</footer>
+
+<script>
+let foto=0;
+const fotos=document.querySelectorAll('.cuadro img');
+function mostrar(n){
+fotos[foto].classList.remove('activa');
+foto=(n+fotos.length)%fotos.length;
+fotos[foto].classList.add('activa');
+}
+function mover(paso){mostrar(foto+paso);}
+setInterval(function(){mostrar(foto+1);},4000);
+</script>
 
 </body>
 </html>
